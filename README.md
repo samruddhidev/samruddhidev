@@ -132,64 +132,43 @@ I believe every project is an opportunity to learn something new, solve a proble
 
 ## 📊 GitHub Activity
 
-My GitHub profile is continuously evolving as I learn, experiment, and build.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=samruddhidev&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhidev&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=samruddhidev&theme=tokyonight" />
-</p>
-
----
-
-## 🌱 My Learning Philosophy
-
-<p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="400"/>
-</p>
-
 ```text
-┌──[ LEARNING PROCESS ]────────────────────────────────────────┐
+┌──[ GITHUB SYSTEM ]───────────────────────────────────────────┐
 
-  LEARN
-    ↓
-  BUILD
-    ↓
-  EXPERIMENT
-    ↓
-  BREAK
-    ↓
-  DEBUG
-    ↓
-  IMPROVE
-    ↓
-  REPEAT
+  USER       : samruddhidev
+  PLATFORM   : GitHub
+  STATUS     : ACTIVE ●
+
+  COMMITS    : Tracking live activity
+  PULL REQS  : Tracking contributions
+  STARS      : Tracking repositories
 
 └──────────────────────────────────────────────────────────────┘
 ```
 
-> **Learn → Build → Break → Fix → Improve → Repeat.**
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=samruddhidev&theme=tokyonight" width="100%"/>
+</p>
 
-I'm constantly learning, experimenting, and exploring how technology can be used to create meaningful solutions.
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=samruddhidev&theme=tokyonight" width="48%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=samruddhidev&theme=tokyonight" width="48%"/>
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://github.com/samruddhidev">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
 
-  <a href="YOUR-LINKEDIN-URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+<a href="https://github.com/samruddhidev">
+<img src="https://img.shields.io/badge/GitHub-samruddhidev-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="YOUR-LINKEDIN-URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
 </p>
 
 ```text
