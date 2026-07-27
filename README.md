@@ -1,10 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=SAMRUDDHI&fontSize=60&fontAlignY=35&animation=fadeIn&desc=AI%20%26%20Data%20Science%20Student%20%7C%20AI%20Builder&descAlignY=60&descSize=20"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Exploring+Generative+AI;Building+AI+%26+Automation+Projects;Learning+%7C+Building+%7C+Innovating" />
-</p>
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
