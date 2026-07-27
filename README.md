@@ -1,16 +1,32 @@
-## Hi there 👋
+```text
+╔══════════════════════════════════════════════════════════════╗
+║                    SYSTEM INITIALIZED                       ║
+╚══════════════════════════════════════════════════════════════╝
 
-<!--
-**samruddhidev/samruddhidev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+       ███████╗ █████╗ ███╗   ███╗
+       ██╔════╝██╔══██╗████╗ ████║
+       ███████╗███████║██╔████╔██║
+       ╚════██║██╔══██║██║╚██╔╝██║
+       ███████║██║  ██║██║ ╚═╝ ██║
+       ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝
 
-Here are some ideas to get you started:
+┌──[ SYSTEM INFO ]────────────────────────────────────────────┐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  USER       : Samruddhi Jain
+  OS         : Windows
+  KERNEL     : B.Tech AI & Data Science Student
+  LOCATION   : Mumbai, India
+
+  LANGUAGES  : Python | C | JavaScript
+  AI/ML      : Machine Learning | Deep Learning
+  TOOLS      : Git | GitHub | Streamlit | Tableau
+  AUTOMATION : n8n | AI Automation
+
+  CURRENTLY  : Building AI-powered solutions
+  LEARNING   : Generative AI | LLMs | AI Automation
+
+  HOBBIES    : Coding | Exploring AI | Creativity
+  STATUS     : ONLINE ●
+
+└──────────────────────────────────────────────────────────────┘
+```
