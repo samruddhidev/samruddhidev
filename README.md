@@ -165,7 +165,7 @@ I believe every project is an opportunity to learn something new, solve a proble
 <img src="https://img.shields.io/badge/GitHub-samruddhidev-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="YOUR-LINKEDIN-URL">
+<a href="https://www.linkedin.com/in/samruddhi-jain-091691351/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -175,7 +175,7 @@ I believe every project is an opportunity to learn something new, solve a proble
 ┌──[ CONNECTION ]──────────────────────────────────────────────┐
 
   GITHUB     : github.com/samruddhidev
-  LINKEDIN   : YOUR-LINKEDIN-URL
+  LINKEDIN   : https://www.linkedin.com/in/samruddhi-jain-091691351/
 
   STATUS     : OPEN TO LEARNING & COLLABORATION ●
 
