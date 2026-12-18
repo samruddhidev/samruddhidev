@@ -1,64 +1,78 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hey,%20I%27m%20Sam&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Builder&descAlignY=60&descSize=20" width="100%"/>
+
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=700&lines=I+build+things+that+see%2C+listen+and+talk;Computer+Vision+%7C+NLP+%7C+LLMs;Currently+building+HaqSe;Exploring+AI+for+healthcare+monitoring" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&color=6C63FF&center=true&vCenter=true&width=700&duration=1&pause=100000&lines=Hey,+I'm+Sam+%F0%9F%91%8B" />
+  <img src="https://img.shields.io/badge/CGPA-9.8-6C63FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SIH%202026-Top%2045-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google%20AI-Professional%20Certificate-34A853?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mumbai-India-FF6B6B?style=for-the-badge" />
 </p>
 
-```text
-╔══════════════════════════════════════════════════════════════╗
-║                     SYSTEM INITIALIZED                      ║
-╚══════════════════════════════════════════════════════════════╝
+---
 
-       ███████╗ █████╗ ███╗   ███╗
-       ██╔════╝██╔══██╗████╗ ████║
-       ███████╗███████║██╔████╔██║
-       ╚════██║██╔══██║██║╚██╔╝██║
-       ███████║██║  ██║██║ ╚═╝ ██║
-       ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝
+## 👩‍💻 About Me
 
-┌──[ SYSTEM INFO ]────────────────────────────────────────────┐
+I'm a **B.Tech AI & Data Science** student at K. J. Somaiya, and I love turning "Can I build this?" into a working proof of concept.
 
-  USER       : Samruddhi Jain
-  ROLE       : AI & Data Science Student (CGPA 9.8)
-  COLLEGE    : K. J. Somaiya School of Engineering
-  LOCATION   : Mumbai, India
+I work mostly with **computer vision, NLP and LLMs**, and I'm currently building **HaqSe**, a voice-based assistant that helps people find welfare schemes. I'm also exploring how AI can power **non-invasive, real-time healthcare monitoring**.
 
-  LANGUAGES  : Python | SQL | JavaScript
-  AI/ML      : Computer Vision | NLP | Machine Learning
-  GEN AI     : LLMs (Groq, LLaMA) | RAG | Prompt Engineering
-  TOOLS      : OpenCV | MediaPipe | Streamlit | n8n | Git
+---
 
-  FOCUS      : Real-time Vision, NLP & Speech AI
-  BUILDING   : HaqSe (voice + NLP) | AI for healthcare PoCs
-
-  STATUS     : ONLINE ●
-
-└──────────────────────────────────────────────────────────────┘
-```
-
-## 👋 About Me
+## 🧩 Things I've Built
 
 <table>
 <tr>
-<td width="55%">
+<td width="33%" valign="top">
 
-I'm an **AI & Data Science student** who builds things that **see, listen and talk**: computer vision, NLP and LLM-powered systems.
+### ✋ Air Canvas
+Draw in the air with real-time hand tracking.
 
-Most of my projects start with a simple question:
-
-> **"Can I build this?"**
-
-From there, I experiment, build a working proof of concept, and turn it into something people can actually use.
-
-Right now I'm building **HaqSe**, a voice-based assistant for welfare access, and exploring how **AI can power non-invasive, real-time healthcare monitoring**. 🚀
+`MediaPipe` `JavaScript`
 
 </td>
+<td width="33%" valign="top">
 
-<td width="45%" align="center">
+### 🙂 Facial Biometrics
+Real-time face recognition that authenticates users from a live camera feed.
 
-<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="400"/>
+`Python` `OpenCV`
+
+</td>
+<td width="33%" valign="top">
+
+### 🗣️ HaqSe *(in progress)*
+Speak your situation, get matched to welfare schemes.
+
+`NLP` `Speech AI` `Python`
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### 🔐 QuSecure
+Quantum-safe UPI framework. Top 45 of 170+ teams at SIH 2026.
+
+`Python` `Cryptography`
+
+</td>
+<td width="33%" valign="top">
+
+### 🤖 LLM Automation
+Offer letters, Telegram bots and HR workflows.
+
+`Groq` `LLaMA` `n8n`
+
+</td>
+<td width="33%" valign="top">
+
+### 🩺 Healthcare PoC *(coming soon)*
+Non-invasive, real-time monitoring with vision and signals.
+
+`OpenCV` `ML`
 
 </td>
 </tr>
@@ -66,46 +80,19 @@ Right now I'm building **HaqSe**, a voice-based assistant for welfare access, an
 
 ---
 
-## 🧩 Things I've Built
-
-| Project | What it does | Stack |
-|---|---|---|
-| ✋ **Air Canvas** | Draw in the air with real-time hand tracking | MediaPipe, JavaScript |
-| 🙂 **Facial Biometrics** | Real-time face recognition for authentication | Python, OpenCV |
-| 🗣️ **HaqSe** *(in progress)* | Speak your situation, get matched to welfare schemes | NLP, Speech AI, Python |
-| 🔐 **QuSecure** | Quantum-safe UPI framework (Top 45 of 170+ teams, SIH 2026) | Python, Cryptography |
-| 🤖 **LLM Automation** | Offer letters, Telegram bots and HR workflows | Groq, LLaMA, n8n |
-
----
-
 ## 🛠️ Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css,opencv,sklearn,pandas,numpy,git,github,vscode" />
-
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,opencv,sklearn,pandas,numpy,git,github,vscode" />
 </p>
 
 <p align="center">
-
-`Computer Vision` • `NLP` • `Machine Learning` • `LLMs` • `Streamlit` • `Tableau` • `n8n`
-
+  <code>Computer Vision</code> • <code>NLP</code> • <code>Machine Learning</code> • <code>LLMs</code> • <code>Streamlit</code> • <code>Tableau</code> • <code>n8n</code>
 </p>
 
 ---
 
-## 📊 GitHub Activity
-
-```text
-┌──[ GITHUB SYSTEM ]───────────────────────────────────────────┐
-
-  USER       : samruddhidev
-  ROLE       : AI & Data Science Student
-  STATUS     : ACTIVE ●
-  OPEN TO    : Internships • Research • Hackathons
-
-└──────────────────────────────────────────────────────────────┘
-```
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=samruddhidev&theme=tokyonight" width="100%"/>
@@ -121,35 +108,14 @@ Right now I'm building **HaqSe**, a voice-based assistant for welfare access, an
 ## 🤝 Let's Connect
 
 <p align="center">
-
-<a href="https://github.com/samruddhidev">
-<img src="https://img.shields.io/badge/GitHub-samruddhidev-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/samruddhi-jain-091691351/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
+  <a href="https://www.linkedin.com/in/samruddhi-jain-091691351/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:samruddhi.jain@somaiya.edu">
+    <img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
-```text
-┌──[ CONNECTION ]──────────────────────────────────────────────┐
+<p align="center"><i>Open to internships, research and hackathons ✨</i></p>
 
-  GITHUB     : github.com/samruddhidev
-  LINKEDIN   : linkedin.com/in/samruddhi-jain-091691351
-  EMAIL      : samruddhi.jain@somaiya.edu
-
-  STATUS     : OPEN TO INTERNSHIPS & COLLABORATION ●
-
-└──────────────────────────────────────────────────────────────┘
-```
-
----
-
-<p align="center">
-
-**✨ Curious Mind • Continuous Learner • AI Builder ✨**
-
-Thanks for visiting my profile! 🚀
-
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
