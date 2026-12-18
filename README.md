@@ -10,10 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/CGPA-9.8-6C63FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SIH%202026-Top%2045-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Google%20AI-Professional%20Certificate-34A853?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Mumbai-India-FF6B6B?style=for-the-badge" />
-</p>
+
 
 ---
 
