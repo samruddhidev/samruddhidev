@@ -1,85 +1,21 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350"/>
-</p>
+<h1 align="center">Hey, I'm Sam 👋</h1>
+
+<!-- keep your illustration here if you want:
+<p align="center"><img src="YOUR_IMAGE_URL" width="420"/></p> -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;AI+Builder;Exploring+Generative+AI;Building+AI+%26+Automation+Projects;Learning+%7C+Building+%7C+Innovating" />
+  AI & Data Science student at K. J. Somaiya, Mumbai<br>
+  I build things that see, listen and talk: computer vision, NLP and LLMs.
 </p>
 
 ```text
-╔══════════════════════════════════════════════════════════════╗
-║                     SYSTEM INITIALIZED                      ║
-╚══════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════╗
+║          SYSTEM INITIALIZED          ║
+╚══════════════════════════════════════╝
 
-       ███████╗ █████╗ ███╗   ███╗
-       ██╔════╝██╔══██╗████╗ ████║
-       ███████╗███████║██╔████╔██║
-       ╚════██║██╔══██║██║╚██╔╝██║
-       ███████║██║  ██║██║ ╚═╝ ██║
-       ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝
+        <-- paste your SJM ASCII banner here -->
 
-┌──[ SYSTEM INFO ]────────────────────────────────────────────┐
-
-  USER       : Samruddhi Jain
-  ROLE       : AI & Data Science Student
-  OS         : Windows
-  LOCATION   : Mumbai, India
-
-  LANGUAGES  : Python | C | JavaScript
-  AI/ML      : Machine Learning | Deep Learning
-  TOOLS      : Git | GitHub | Streamlit | Tableau
-  AUTOMATION : n8n | AI Automation
-
-  FOCUS      : AI Engineering & Intelligent Automation
-  LEARNING   : Generative AI | LLMs | Agentic AI
-
-  INTERESTS  : Coding | AI | Innovation | Creativity
-  STATUS     : ONLINE ●
-
-└──────────────────────────────────────────────────────────────┘
-```
-
-## 👋 Hey, I'm Samruddhi!
-
-<table>
-<tr>
-<td width="55%">
-
-I'm an **AI & Data Science student** passionate about exploring the intersection of **Artificial Intelligence, Data, and Automation**.
-
-Most of my projects start with a simple question:
-
-> **"Can I build this?"**
-
-From there, I enjoy experimenting with new technologies, learning by building, and turning ideas into practical solutions.
-
-Currently, I'm exploring **Generative AI, Large Language Models, Agentic AI, and AI Automation**, while strengthening my skills in **Python, Machine Learning, Deep Learning, and Data Science**.
-
-I believe every project is an opportunity to learn something new, solve a problem, and build something better. 🚀
-
-</td>
-
-<td width="45%" align="center">
-
-<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="400"/>
-
-</td>
-</tr>
-</table>
-
----
-
-## 💡 Currently Exploring
-
-```text
-> Generative AI
-> Large Language Models (LLMs)
-> Agentic AI
-> AI Automation
-> Machine Learning
-> Deep Learning
-> Data Science
-> Intelligent Systems
+  FOCUS : Computer Vision • NLP • Speech AI • LLM Automation
 ```
 
 ---
@@ -87,42 +23,38 @@ I believe every project is an opportunity to learn something new, solve a proble
 ## 🛠️ Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,js,html,css,git,github,vscode" />
-
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,opencv,sklearn,pandas,numpy,git,github,vscode" />
 </p>
 
 <p align="center">
 
-`Machine Learning` • `Deep Learning` • `Streamlit` • `Tableau` • `n8n` • `AI Automation`
+`Computer Vision` • `NLP` • `Machine Learning` • `LLMs (Groq, LLaMA)` • `Streamlit` • `n8n` • `Tableau`
 
 </p>
 
 ---
 
-## 🚀 What I'm Building & Learning
+## 🚀 What I'm Building
 
 <table>
 <tr>
 <td width="50%">
 
-### 🤖 Artificial Intelligence
+### 🎙️ HaqSe (in progress)
 
-- Exploring Generative AI
-- Learning LLM applications
-- Understanding Agentic AI
-- Building Machine Learning projects
+- Voice-first assistant that helps people find welfare schemes
+- Speech-to-text + NLP for intent detection and entity extraction
+- Built for low-literacy, multilingual users
 
 </td>
 
 <td width="50%">
 
-### ⚙️ AI Automation
+### 🩺 AI for Healthcare
 
-- Building n8n workflows
-- Exploring intelligent automation
-- Connecting AI with real-world workflows
-- Creating practical AI solutions
+- Exploring non-invasive, real-time monitoring with vision and signals
+- Building PoCs with landmark detection and expression analysis
+- Interested in neonatal and patient-care applications
 
 </td>
 </tr>
@@ -130,20 +62,31 @@ I believe every project is an opportunity to learn something new, solve a proble
 
 ---
 
+## 🧩 Things I've Built
+
+| Project | What it does | Stack |
+|---|---|---|
+| ✋ **Air Canvas** | Draw in the air with real-time hand tracking | MediaPipe, JavaScript |
+| 🙂 **Facial Biometrics** | Real-time face recognition for authentication | Python, OpenCV |
+| 🔐 **QuSecure** | Quantum-safe UPI framework (Top 45 of 170+ teams, SIH 2026) | Python, Cryptography |
+| 🤖 **LLM Automation** | Offer letters, Telegram bots and HR workflows | Groq, LLaMA, n8n |
+
+<!-- Tip: link each name, e.g. **[Air Canvas](https://github.com/samruddhidev/REPO-NAME)** -->
+
+---
+
 ## 📊 GitHub Activity
 
 ```text
-┌──[ GITHUB SYSTEM ]───────────────────────────────────────────┐
+┌──[ GITHUB SYSTEM ]──────────────────────────────┐
 
   USER       : samruddhidev
-  PLATFORM   : GitHub
+  ROLE       : AI & Data Science Student
+  LOCATION   : Mumbai, India
   STATUS     : ACTIVE ●
+  OPEN TO    : Internships • Research • Hackathons
 
-  COMMITS    : Tracking live activity
-  PULL REQS  : Tracking contributions
-  STARS      : Tracking repositories
-
-└──────────────────────────────────────────────────────────────┘
+└─────────────────────────────────────────────────┘
 ```
 
 <p align="center">
@@ -160,66 +103,6 @@ I believe every project is an opportunity to learn something new, solve a proble
 ## 🤝 Let's Connect
 
 <p align="center">
-
-<a href="https://github.com/samruddhidev">
-<img src="https://img.shields.io/badge/GitHub-samruddhidev-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/samruddhi-jain-091691351/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
-
-```text
-┌──[ CONNECTION ]──────────────────────────────────────────────┐
-
-  GITHUB     : github.com/samruddhidev
-  LINKEDIN   : https://www.linkedin.com/in/samruddhi-jain-091691351/
-
-  STATUS     : OPEN TO LEARNING & COLLABORATION ●
-
-└──────────────────────────────────────────────────────────────┘
-```
-
----
-
-<p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500"/>
-</p>
-
-```text
-┌──[ TERMINAL SESSION ]────────────────────────────────────────┐
-
-  samruddhi@github:~$ whoami
-
-  > AI & Data Science Student
-  > AI Builder
-  > Automation Explorer
-  > Future-focused Problem Solver
-
-  samruddhi@github:~$ echo "Building. Learning. Innovating."
-
-  Building. Learning. Innovating. 🚀
-
-  samruddhi@github:~$ echo "Let's build the future."
-
-  Let's build the future. ✨
-
-  samruddhi@github:~$ exit
-
-  Session terminated.
-  Connection closed...
-
-  The journey continues.
-
-└──────────────────────────────────────────────────────────────┘
-```
-
-<p align="center">
-
-**✨ Curious Mind • Continuous Learner • AI Builder ✨**
-
-Thanks for visiting my profile! 🚀
-
+  <a href="https://www.linkedin.com/in/samruddhi-jain-091691351/">LinkedIn</a> •
+  <a href="mailto:samruddhi.jain@somaiya.edu">Email</a>
 </p>
