@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hey,+I'm+Sam+%F0%9F%91%8B;AI+%26+Data+Science+Student;Computer+Vision+%7C+NLP+%7C+LLMs;Building+HaqSe;AI+for+Healthcare+Monitoring" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hey+Sam!+%F0%9F%91%8B&repeat=false" />
 </p>
 
 ```text
@@ -38,7 +38,7 @@
 └──────────────────────────────────────────────────────────────┘
 ```
 
-## 👋 Hey, I'm Sam!
+## 👋 About Me
 
 <table>
 <tr>
@@ -145,31 +145,6 @@ Right now I'm building **HaqSe**, a voice-based assistant for welfare access, an
 ```
 
 ---
-
-<p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500"/>
-</p>
-
-```text
-┌──[ TERMINAL SESSION ]────────────────────────────────────────┐
-
-  sam@github:~$ whoami
-
-  > AI & Data Science Student
-  > Computer Vision + NLP Builder
-  > Hackathon Finalist (SIH 2026, Top 45)
-
-  sam@github:~$ echo "Building. Learning. Innovating."
-
-  Building. Learning. Innovating. 🚀
-
-  sam@github:~$ exit
-
-  Session terminated.
-  The journey continues.
-
-└──────────────────────────────────────────────────────────────┘
-```
 
 <p align="center">
 
