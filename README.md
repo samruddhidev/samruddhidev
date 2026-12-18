@@ -21,7 +21,7 @@
 
 I'm a **B.Tech AI & Data Science** student at K. J. Somaiya, and I love turning "Can I build this?" into a working proof of concept.
 
-I work mostly with **computer vision, NLP and LLMs**, and I'm currently building **HaqSe**, a voice-based assistant that helps people find welfare schemes. I'm also exploring how AI can power **non-invasive, real-time healthcare monitoring**.
+I work mostly with **computer vision, NLP and LLMs**, and I like turning ideas into working prototypes, from real-time hand tracking to quantum-safe payments to LLM-powered automation.
 
 ---
 
