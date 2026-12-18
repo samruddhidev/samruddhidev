@@ -1,4 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hey,%20I%27m%20Sam&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Builder&descAlignY=60&descSize=20" width="100%"/>
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350"/>
+</p>
+
+<h1 align="center">Hey, I'm Sam 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=700&lines=I+build+things+that+see%2C+listen+and+talk;Computer+Vision+%7C+NLP+%7C+LLMs;Currently+building+HaqSe;Exploring+AI+for+healthcare+monitoring" />
@@ -117,5 +121,3 @@ Non-invasive, real-time monitoring with vision and signals.
 </p>
 
 <p align="center"><i>Open to internships, research and hackathons ✨</i></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
